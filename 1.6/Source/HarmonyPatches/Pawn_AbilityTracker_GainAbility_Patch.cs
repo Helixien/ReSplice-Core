@@ -9,6 +9,7 @@ namespace ReSpliceCore
     {
         public static void Postfix(Pawn_AbilityTracker __instance, AbilityDef def)
         {
+            ResurrectCooldowns.Restore(__instance, def);
             if (__instance.pawn.RaceProps.Humanlike && __instance.abilities.Any((Ability a) => a.def == def))
             {
                 var extension = def.GetModExtension<GeneExtension>();

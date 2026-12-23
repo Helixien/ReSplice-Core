@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<AbilityDef Name="RS_PsychicGeneAbility" Abstract="True">
+		<jobDef>CastAbilityOnThingWithoutWeaponInterruptible</jobDef>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>24.9</range>
+			<requireLineOfSight>true</requireLineOfSight>
+			<targetParams>
+				<canTargetHumans>true</canTargetHumans>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetMechs>false</canTargetMechs>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetSelf>false</canTargetSelf>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>PsycastPsychicEffect</fleckDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef ParentName="RS_PsychicGeneAbility">
+		<defName>RS_PsyParalysis</defName>
+		<label>psy paralysis</label>
+		<description>Disrupt the target's motor control with a psychic pulse, briefly stunning them. The more psychically sensitive the target is, the longer the paralysis lasts.</description>
+		<iconPath>UI/Icons/Genes/RS_PsyParalysis</iconPath>
+		<cooldownTicksRange>1200</cooldownTicksRange>
+		<statBases>
+			<Ability_Duration>3</Ability_Duration>
+		</statBases>
+		<verbProperties>
+			<warmupTime>0.5</warmupTime>
+			<targetParams>
+				<onlyTargetPsychicSensitive>true</onlyTargetPsychicSensitive>
+				<neverTargetIncapacitated>true</neverTargetIncapacitated>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityEffectWithDuration">
+				<compClass>CompAbilityEffect_Stun</compClass>
+				<durationMultiplier>PsychicSensitivity</durationMultiplier>
+				<psychic>true</psychic>
+				<goodwillImpact>-15</goodwillImpact>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef ParentName="RS_PsychicGeneAbility">
+		<defName>RS_CalmingSoothe</defName>
+		<label>calming soothe</label>
+		<description>Project a wave of calm into the mind of a person or animal, ending a mental state or catatonic breakdown.</description>
+		<iconPath>UI/Icons/Genes/RS_CalmingSoothe</iconPath>
+		<cooldownTicksRange>60000</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<warmupTime>1</warmupTime>
+			<violent>false</violent>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityEffect">
+				<compClass>ReSpliceCore.CompAbilityEffect_CalmingSoothe</compClass>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>RS_Resurrect</defName>
+		<label>resurrect</label>
+		<description>Infuse a corpse with archites to restore it to life. The longer the body has decayed, the greater the risk of lasting health problems. A desiccated corpse cannot be revived.</description>
+		<iconPath>UI/Abilities/Resurrect</iconPath>
+		<cooldownTicksRange>6840000~7560000</cooldownTicksRange>
+		<warmupMote>Mote_ResurrectAbility</warmupMote>
+		<warmupStartSound>Resurrect_Cast</warmupStartSound>
+		<hostile>false</hostile>
+		<sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>ReSpliceCore.Verb_ArchiteResurrect</verbClass>
+			<drawAimPie>false</drawAimPie>
+			<range>-1</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>Resurrect_Resolve</soundCast>
+			<targetParams>
+				<canTargetPawns>false</canTargetPawns>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetCorpses>true</canTargetCorpses>
+				<canTargetMechs>false</canTargetMechs>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_Resurrect">
+				<compClass>ReSpliceCore.CompAbilityEffect_ArchiteResurrect</compClass>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef ParentName="LongJump">
+		<defName>RS_FeatherJump</defName>
+		<label>feather jump</label>
+		<description>Spread your feathered wings and leap to a distant location.</description>
+		<iconPath>UI/Abilities/RS_FeatherJump</iconPath>
+		<cooldownTicksRange>120</cooldownTicksRange>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<range>29.9</range>
+		</verbProperties>
+		<!-- Wings provide lift without the hemogen cost of longjump legs. -->
+		<comps Inherit="False" />
+	</AbilityDef>
+</Defs>

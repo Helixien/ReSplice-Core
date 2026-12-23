@@ -7,6 +7,11 @@ namespace ReSpliceCore
     [HarmonyPatch(typeof(Pawn_AbilityTracker), "RemoveAbility")]
     public static class Pawn_AbilityTracker_RemoveAbility_Patch
     {
+        public static void Prefix(Pawn_AbilityTracker __instance, AbilityDef def)
+        {
+            ResurrectCooldowns.Capture(__instance, def);
+        }
+
         public static void Postfix(Pawn_AbilityTracker __instance, AbilityDef def)
         {
             var pawn = __instance.pawn;

@@ -17,7 +17,7 @@
 		<defName>RS_VoidTouched</defName>
 		<label>void touched</label>
 		<labelShortAdj>void-touched</labelShortAdj>
-		<description>Carriers of this gene have seen the depths of the void and drunk from its essence. It lives inside them still, guiding their actions and twisting their flesh. It has turned their hair brittle and white. They no longer need sleep or comfort. The void provides for them.</description>
+		<description>Carriers of this gene have been touched by the void. Their hair turns white, their eyes turn gray, and they no longer need sleep or comfort. They can induce terrifying hallucinations in others, causing them to flee in panic.</description>
 		<iconPath>UI/Icons/Genes/Gene_VoidTouched</iconPath>
 		<displayOrderInCategory>0</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -34,7 +34,7 @@
 			<li>Comfort</li>
 		</disablesNeeds>
 		<customEffectDescriptions>
-			<li>Gives the void touched hediff!</li>
+			<li>Rapidly regenerates damaged tissue.</li>
 		</customEffectDescriptions>
 		<abilities>
 			<li>VoidTerror</li>
@@ -134,7 +134,7 @@
 	<GeneDef ParentName="RS_DarkArchiteBase">
 		<defName>RS_UnnaturalHealing</defName>
 		<label>unnatural healing</label>
-		<description>Carriers can use dark psychic influence to heal someone. The process will stop bleeding, restore blood loss, and can even heal significant injuries. However, it may also have unexpected side effects.</description>
+		<description>Carriers of this gene can use dark psychic powers to heal others. They can stop bleeding, replace lost blood, and even heal serious injuries. The process sometimes has unexpected side effects.</description>
 		<iconPath>UI/Icons/Genes/Gene_UnnaturalHealing</iconPath>
 		<displayOrderInCategory>5</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -177,7 +177,7 @@
 	<GeneDef ParentName="RS_DarkArchiteBase">
 		<defName>RS_TransmuteSteel</defName>
 		<label>transmute steel</label>
-		<description>Carriers can reconfigure steel at the atomic level, turning it into a random valuable material. Can target a stack of steel or a steel slag chunk.</description>
+		<description>Carriers of this gene can turn steel into a random valuable material by rearranging its atoms. This even works on the steel in slag chunks.</description>
 		<iconPath>UI/Icons/Genes/Gene_TransmuteSteel</iconPath>
 		<displayOrderInCategory>10</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -220,7 +220,7 @@
 	<GeneDef ParentName="RS_DarkArchiteBase">
 		<defName>RS_DeadlifeDust</defName>
 		<label>deadlife dust</label>
-		<description>Carriers can release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level.</description>
+		<description>Carriers of this gene can release a cloud of microscopic archites called deadlife dust. The archites reanimate nearby corpses as shamblers which attack only the carrier's enemies.</description>
 		<iconPath>UI/Icons/Genes/Gene_DeadlifeDust</iconPath>
 		<displayOrderInCategory>15</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -263,7 +263,7 @@
 	<GeneDef ParentName="RS_DarkArchiteBase">
 		<defName>RS_ShapeFlesh</defName>
 		<label>shape flesh</label>
-		<description>Carriers can induce a dark archotech to reconfigure a corpse into a horrendous fleshbeast. The fleshbeast will be hostile to all humans, including the one who created it.</description>
+		<description>Carriers of this gene can induce a dark archotech to reshape a corpse into a fleshbeast. The fleshbeast is hostile to all humans, including the carrier.</description>
 		<iconPath>UI/Icons/Genes/Gene_ShapeFlesh</iconPath>
 		<displayOrderInCategory>20</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -306,7 +306,7 @@
 	<GeneDef ParentName="RS_DarkArchiteBase">
 		<defName>RS_PsychicSlaughter</defName>
 		<label>psychic slaughter</label>
-		<description>Carriers can use dark psychic power to induce chaotic reconfiguration of flesh. This kills a flesh creature in seconds and converts its body into a pile of twisted flesh.</description>
+		<description>Carriers of this gene can use dark psychic powers to distort a creature's body from within. This kills the victim in seconds, leaving only a pile of twisted flesh.</description>
 		<iconPath>UI/Icons/Genes/Gene_Slaughter</iconPath>
 		<displayOrderInCategory>25</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
@@ -350,7 +350,13 @@
 		<defName>RS_Tentacle_Limbs</defName>
 		<label>tentacle limbs</label>
 		<geneClass>ReSpliceCore.Gene_FleshTentacles</geneClass>
-		<description>Carriers of this gene grow tentacle-like appendages instead of one or two of their arms.</description>
+		<description>Carriers of this gene can grow muscular tentacles in place of one or both arms. These tentacles are more dexterous than human hands.</description>
+		<descriptionHyperlinks>
+			<HediffDef>Tentacle</HediffDef>
+		</descriptionHyperlinks>
+		<customEffectDescriptions>
+			<li>A surgically removed tentacle may turn into a fleshbeast.</li>
+		</customEffectDescriptions>
 		<iconPath>UI/Icons/Genes/Gene_TentacleLimbs</iconPath>
 		<iconColor>(0.75, 0.75, 0.75)</iconColor>
 		<displayOrderInCategory>1005</displayOrderInCategory>
@@ -367,7 +373,13 @@
 		<defName>RS_Tentacle_Whip</defName>
 		<label>flesh whips</label>
 		<geneClass>ReSpliceCore.Gene_FleshWhips</geneClass>
-		<description>Carriers of this gene grow tentacle-like appendages with sharp bone-like spikes made from bioferrite instead of one or two of their arms.</description>
+		<description>Carriers of this gene can grow long, whiplike tentacles in place of one or both arms. Each tentacle ends in a sharp blade which the carrier can use in melee combat.</description>
+		<descriptionHyperlinks>
+			<HediffDef>FleshWhip</HediffDef>
+		</descriptionHyperlinks>
+		<customEffectDescriptions>
+			<li>A surgically removed flesh whip may turn into a fleshbeast.</li>
+		</customEffectDescriptions>
 		<iconPath>UI/Icons/Genes/Gene_WhipLimbs</iconPath>
 		<iconColor>(0.75, 0.75, 0.75)</iconColor>
 		<displayOrderInCategory>1010</displayOrderInCategory>

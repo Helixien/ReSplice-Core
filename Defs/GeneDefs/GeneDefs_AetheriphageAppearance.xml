@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<GeneDef ParentName="GeneEyeColor">
+		<defName>RS_Eyes_Yellow</defName>
+		<label>yellow eyes</label>
+		<labelShortAdj>yellow-eyed</labelShortAdj>
+		<description>Carriers of this gene have deeply yellow-pigmented eyes.</description>
+		<iconPath>UI/Icons/Genes/RS_YellowEyes</iconPath>
+		<displayOrderInCategory>3</displayOrderInCategory>
+		<renderNodeProperties>
+			<!-- The directional textures already contain both eyes at head scale. -->
+			<li>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<parentTagDef>Head</parentTagDef>
+				<texPath>Things/Pawn/Humanlike/HeadAttachments/RS_YellowEyes/RS_YellowEyes_Male</texPath>
+				<texPathFemale>Things/Pawn/Humanlike/HeadAttachments/RS_YellowEyes/RS_YellowEyes_Female</texPathFemale>
+				<visibleFacing>
+					<li>East</li>
+					<li>South</li>
+					<li>West</li>
+				</visibleFacing>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<baseLayer>54</baseLayer>
+			</li>
+		</renderNodeProperties>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>RS_Featherwings</defName>
+		<label>featherwings</label>
+		<description>Carriers of this gene grow a pair of large, feathered wings which allow them to jump great distances. The feathers also help protect them from the cold.</description>
+		<iconPath>UI/Icons/Genes/RS_Featherwings</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>1002</displayOrderInCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<exclusionTags>
+			<li>Wing</li>
+			<li>Wings</li>
+		</exclusionTags>
+		<abilities>
+			<li>RS_FeatherJump</li>
+		</abilities>
+		<descriptionHyperlinks>
+			<AbilityDef>RS_FeatherJump</AbilityDef>
+		</descriptionHyperlinks>
+		<statOffsets>
+			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
+		</statOffsets>
+		<renderNodeProperties>
+			<li>
+				<workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+				<parentTagDef>Body</parentTagDef>
+				<texPath>Things/Pawn/Humanlike/BodyAttachments/RS_Featherwings/RS_Featherwings</texPath>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<overrideMeshSize>(1.25, 1.25)</overrideMeshSize>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData>
+						<layer>-2</layer>
+					</defaultData>
+					<dataNorth>
+						<layer>80</layer>
+						<offset>(0, 0, 0.2)</offset>
+					</dataNorth>
+					<dataSouth>
+						<offset>(0, 0, -0.1)</offset>
+					</dataSouth>
+					<dataEast>
+						<offset>(-0.3, 0, 0)</offset>
+					</dataEast>
+					<dataWest>
+						<offset>(0.3, 0, 0)</offset>
+					</dataWest>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</GeneDef>
+</Defs>

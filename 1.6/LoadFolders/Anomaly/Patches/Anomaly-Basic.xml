@@ -6,7 +6,7 @@
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/HediffDef[defName="VoidTouched"]/description</xpath>
 				<value>
-					<description>This person has seen the depths of the void and drank from its essence. It changed them on a genetic level, living inside them still, guiding their actions and twisting their flesh. From now on, to eternity!</description>
+					<description>The void has altered this person's flesh down to the last cell. Their wounds close with unnatural speed.</description>
 				</value>
 			</li>
 			<li Class="PatchOperationReplace">

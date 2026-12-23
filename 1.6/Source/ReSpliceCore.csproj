@@ -53,6 +53,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="..\..\Source\*.cs" Link="%(Filename)%(Extension)" />
     <Publicize Include="Assembly-CSharp" />
   </ItemGroup>
 

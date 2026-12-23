@@ -9,6 +9,7 @@ namespace ReSpliceCore
         public static SoundDef RS_GeneCentrifuge_Ambience, RS_XenoGermDuplicator_Ambience;
         public static JobDef RS_InsertThingIntoProcessor;
         public static ThingDef RS_GeneCentrifuge, RS_XenoGermDuplicator;
+        public static GeneDef RS_CarnovoraexStomach, RS_Resurrect;
 
         // Anomaly content
         [MayRequireAnomaly] public static ThingDef RS_DarkArchiteSpike;

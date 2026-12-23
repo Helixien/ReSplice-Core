@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- Like other Biotech genes these use the default genepack weight of 1. -->
+	<GeneDef>
+		<defName>RS_PsyParalysis</defName>
+		<label>psy paralysis</label>
+		<description>Carriers of this gene can emit a psychic pulse that briefly stuns a person or animal. The more psychically sensitive the victim is, the longer the paralysis lasts.</description>
+		<iconPath>UI/Icons/Genes/RS_PsyParalysis</iconPath>
+		<displayCategory>Ability</displayCategory>
+		<abilities>
+			<li>RS_PsyParalysis</li>
+		</abilities>
+		<descriptionHyperlinks>
+			<AbilityDef>RS_PsyParalysis</AbilityDef>
+		</descriptionHyperlinks>
+		<biostatMet>-3</biostatMet>
+		<biostatCpx>1</biostatCpx>
+		<symbolPack>
+			<wholeNameSymbols>
+				<li><symbol>psy-paralyser</symbol></li>
+			</wholeNameSymbols>
+			<prefixSymbols>
+				<li><symbol>para</symbol></li>
+				<li><symbol>psy</symbol></li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li><symbol>paralyser</symbol></li>
+				<li><symbol>stunner</symbol></li>
+				<li><symbol>immobilizer</symbol></li>
+			</suffixSymbols>
+		</symbolPack>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>RS_CalmingSoothe</defName>
+		<label>calming soothe</label>
+		<description>Carriers of this gene can project a feeling of calm into the mind of another person or animal. This can end a mental break or even rouse someone from a catatonic breakdown.</description>
+		<iconPath>UI/Icons/Genes/RS_CalmingSoothe</iconPath>
+		<displayCategory>Ability</displayCategory>
+		<marketValueFactor>1.5</marketValueFactor>
+		<abilities>
+			<li>RS_CalmingSoothe</li>
+		</abilities>
+		<descriptionHyperlinks>
+			<AbilityDef>RS_CalmingSoothe</AbilityDef>
+		</descriptionHyperlinks>
+		<biostatMet>-2</biostatMet>
+		<symbolPack>
+			<wholeNameSymbols>
+				<li><symbol>soother</symbol></li>
+				<li><symbol>calmer</symbol></li>
+			</wholeNameSymbols>
+			<prefixSymbols>
+				<li><symbol>soothe</symbol></li>
+				<li><symbol>calm</symbol></li>
+				<li><symbol>relax</symbol></li>
+				<li><symbol>pacify</symbol></li>
+				<li><symbol>comfort</symbol></li>
+				<li><symbol>ease</symbol></li>
+				<li><symbol>reassure</symbol></li>
+				<li><symbol>alleviate</symbol></li>
+			</prefixSymbols>
+		</symbolPack>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>RS_Resurrect</defName>
+		<label>resurrect</label>
+		<description>Carriers of this gene have archites in their blood which they can transfer to a corpse to bring it back to life. It takes about two years to replenish their supply of archites.</description>
+		<iconPath>UI/Icons/Genes/Gene_Resurrect</iconPath>
+		<displayCategory>Archite</displayCategory>
+		<marketValueFactor>1.5</marketValueFactor>
+		<abilities>
+			<li>RS_Resurrect</li>
+		</abilities>
+		<descriptionHyperlinks>
+			<AbilityDef>RS_Resurrect</AbilityDef>
+		</descriptionHyperlinks>
+		<biostatCpx>4</biostatCpx>
+		<biostatArc>1</biostatArc>
+		<minAgeActive>12</minAgeActive>
+		<symbolPack>
+			<wholeNameSymbols>
+				<li><symbol>resurrector</symbol></li>
+			</wholeNameSymbols>
+			<prefixSymbols>
+				<li><symbol>life</symbol></li>
+			</prefixSymbols>
+		</symbolPack>
+	</GeneDef>
+
+	<GeneDef>
+		<defName>RS_CarnovoraexStomach</defName>
+		<label>carnovaraex</label>
+		<description>Carriers of this gene produce a digestive enzyme that breaks down meat into toxic compounds. Even a small amount of meat in a meal will give them food poisoning. They can digest milk and eggs normally.</description>
+		<descriptionHyperlinks>
+			<HediffDef>FoodPoisoning</HediffDef>
+		</descriptionHyperlinks>
+		<customEffectDescriptions>
+			<li>Avoids meat when other food is available.</li>
+			<li>Eating meat causes food poisoning.</li>
+		</customEffectDescriptions>
+		<iconPath>UI/Icons/Genes/RS_Carnovaraex</iconPath>
+		<geneClass>ReSpliceCore.Gene_CarnovoraexStomach</geneClass>
+		<biostatMet>3</biostatMet>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>10</displayOrderInCategory>
+		<symbolPack>
+			<prefixSymbols>
+				<li><symbol>carno</symbol></li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li><symbol>varaex</symbol></li>
+			</suffixSymbols>
+		</symbolPack>
+	</GeneDef>
+
+	<GeneDef ParentName="UVSensitivityBase">
+		<defName>RS_UVEmpowerment</defName>
+		<label>UV empowerment</label>
+		<labelShortAdj>UV-empowered</labelShortAdj>
+		<description>Carriers of this gene have compounds in their skin that release energy when exposed to UV radiation. This allows them to move faster in sunlight.</description>
+		<iconPath>UI/Icons/Genes/RS_UVEmpowerment</iconPath>
+		<displayOrderInCategory>30</displayOrderInCategory>
+		<dislikesSunlight>false</dislikesSunlight>
+		<conditionalStatAffecters>
+			<li Class="ConditionalStatAffecter_InSunlight">
+				<statFactors>
+					<MoveSpeed>1.2</MoveSpeed>
+				</statFactors>
+			</li>
+		</conditionalStatAffecters>
+		<biostatMet>-3</biostatMet>
+		<symbolPack>
+			<prefixSymbols>
+				<li><symbol>light</symbol></li>
+				<li><symbol>open</symbol></li>
+				<li><symbol>field</symbol></li>
+				<li><symbol>bright</symbol></li>
+				<li><symbol>day</symbol></li>
+			</prefixSymbols>
+		</symbolPack>
+	</GeneDef>
+</Defs>

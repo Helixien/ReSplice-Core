@@ -54,4 +54,5 @@
 	<RS.MessageCannotInfuseInTempFactionMembers>Cannot infuse in temporary faction members.</RS.MessageCannotInfuseInTempFactionMembers>
 	<RS.TargetMustHaveAtLeastOneDarkGene>Target must have at least one dark archite gene.</RS.TargetMustHaveAtLeastOneDarkGene>
 	<RS.CannotInfuseAlreadyHasDarkGene>Cannot infuse {1}, {PAWN_nameDef} already has the dark gene.</RS.CannotInfuseAlreadyHasDarkGene>
+	<RS.ResurrectInvalidCorpse>This corpse cannot be resurrected.</RS.ResurrectInvalidCorpse>
 </LanguageData>
